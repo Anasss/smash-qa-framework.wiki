@@ -1,1 +1,1 @@
-Welcome to the smash-qa-framework wiki!
+Welcome to 🍔 Smashburger QA Framework Wiki!
